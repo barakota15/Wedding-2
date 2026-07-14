@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#551c22" />
+  <meta name="description" content="A wedding invitation for [Bride Name] and [Groom Name]." />
+  <title>[Bride Name] &amp; [Groom Name] — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <audio id="bgMusic" loop>
+    <source src="./src/music.mp3" type="audio/mpeg">
+  </audio>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="petal-field" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <button class="sound-toggle opening-sound" id="soundToggle" type="button" aria-pressed="false"
+    aria-label="Turn ambient sound on">♪ <span>Sound off</span></button>
+
+  <section class="opening" id="opening" aria-label="Open your invitation">
+    <p class="opening-kicker" data-config="openingKicker">A celebration of love</p>
+    <div class="envelope-scene" id="envelopeScene">
+      <div class="envelope" id="envelope" aria-hidden="true">
+        <div class="letter-peek" id="invitationCard"><span class="script"><span data-config="bride">[Bride Name]</span>
+            <em>&amp;</em> <span data-config="groom">[Groom Name]</span></span><span class="tiny">REQUEST THE PLEASURE
+            OF YOUR COMPANY</span></div>
+        <div class="envelope-back"></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <button class="wax-seal" id="waxSeal" type="button" aria-label="Open the wedding invitation"></button>
+        <svg class="envelope-botanical" viewBox="0 0 190 100" aria-hidden="true">
+          <path
+            d="M4 96C33 76 32 38 72 11M15 90c14-4 27 0 35 11M32 69c-12-13-23-13-31-9M50 46c-13-2-20 3-26 12M76 13c-2 17 7 25 19 31M98 42c-11 0-17 5-20 15M91 26c9-9 19-10 28-8M113 19c-2 15 5 25 16 32M128 41c10-1 18 4 23 13M149 54c-3-13 1-22 10-31" />
+        </svg>
+      </div>
+    </div>
+    <p class="tap-hint"><span></span> Tap the seal to open</p>
+  </section>
+
+  <main id="website" class="website" aria-hidden="true">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-mark" href="#home" data-config="monogram">J <i>&amp;</i> M</a>
+      <button class="nav-menu" id="navMenu" type="button" aria-expanded="false" aria-controls="navLinks">Menu
+        <span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#story">Our story</a><a href="#details">Details</a><a href="#guestbook">Guestbook</a><a
+          class="nav-rsvp" href="#rsvp">RSVP</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-photo" id="heroPhoto">
+        <div class="hero-photo-fallback">
+          <div class="silhouette bride-silhouette"></div>
+          <div class="silhouette groom-silhouette"></div><span>Wedding photo<br />placeholder</span>
+        </div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Together with their families</p>
+        <h1><span data-config="bride">[Bride Name]</span><em>&amp;</em><span data-config="groom">[Groom Name]</span>
+        </h1>
+        <p class="hero-invite" data-config="heroInvitationLine">invite you to celebrate their love</p>
+        <div class="hero-rule"><span></span><b>✦</b><span></span></div>
+        <p class="hero-date" data-config="dateDisplay">[Day, Month, Year]</p>
+        <p class="hero-venue"><span data-config="venue">[Venue Name]</span> <i>·</i> <span
+            data-config="city">[City]</span></p>
+      </div>
+      <a class="scroll-cue" href="#countdown"><span></span> Explore our day</a>
+    </section>
+
+    <section class="countdown section" id="countdown">
+      <div class="section-intro centered">
+        <p class="eyebrow">Counting the moments</p>
+        <h2>Until we say <em>“I do”</em></h2>
+      </div>
+      <div class="timer" id="timer" aria-label="Countdown to the wedding">
+        <div><strong id="days">000</strong><span>Days</span></div><b></b>
+        <div><strong id="hours">00</strong><span>Hours</span></div><b></b>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div><b></b>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="timer-note" data-config="dateDisplay">[Day, Month, Year]</p>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="story-heading">
+        <p class="eyebrow">The beginning of always</p>
+        <h2>Our <em>story</em></h2>
+        <p>Every love story is beautiful. Ours is our favorite.</p>
+      </div>
+      <div class="story-line" aria-hidden="true"></div>
+      <div class="moments" id="storyMoments">
+        <article class="moment">
+          <div class="moment-image peach"><span>01</span></div>
+          <div>
+            <p class="eyebrow">The beginning</p>
+            <h3>First meeting</h3>
+            <p>A chance hello that quietly changed everything.</p>
+          </div>
+        </article>
+        <article class="moment reverse">
+          <div class="moment-image garden"><span>02</span></div>
+          <div>
+            <p class="eyebrow">A thousand little moments</p>
+            <h3>Growing together</h3>
+            <p>Years of laughter, shared dreams, and choosing one another.</p>
+          </div>
+        </article>
+        <article class="moment">
+          <div class="moment-image proposal"><span>03</span></div>
+          <div>
+            <p class="eyebrow">The best yes</p>
+            <h3>The proposal</h3>
+            <p>One unforgettable question. One wholehearted answer.</p>
+          </div>
+        </article>
+        <article class="moment reverse">
+          <div class="moment-image champagne"><span>04</span></div>
+          <div>
+            <p class="eyebrow">A new chapter</p>
+            <h3>Forever starts here</h3>
+            <p>And now, we cannot wait to celebrate with the people we love.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="details section" id="details">
+      <div class="details-art" aria-hidden="true">
+        <div class="arch"></div>
+        <div class="floral-line"></div>
+      </div>
+      <div class="details-content">
+        <p class="eyebrow">Save the date</p>
+        <h2>Join us for a day<br /><em>to remember</em></h2>
+        <div class="detail-grid">
+          <div><span class="detail-icon">◷</span>
+            <p class="label" id="ceremonyTitle">Ceremony</p>
+            <p><b id="ceremonyTime">4:30 PM</b><br /><span data-config="dateShort">[Wedding Date]</span></p>
+          </div>
+          <div><span class="detail-icon">✦</span>
+            <p class="label" id="receptionTitle">Reception</p>
+            <p><b id="receptionTime">6:00 PM</b><br /><span id="receptionLocation">Dinner &amp; dancing to follow</span>
+            </p>
+          </div>
+          <div><span class="detail-icon">⌖</span>
+            <p class="label">Location</p>
+            <p><b data-config="venue">[Venue Name]</b><br /><span data-config="address">[Full Address]</span></p>
+          </div>
+          <div><span class="detail-icon">✿</span>
+            <p class="label">Dress code</p>
+            <p><b data-config="dressCode">Formal garden attire</b><br /><span data-config="note">Please arrive 30
+                minutes early.</span></p>
+          </div>
+        </div>
+        <div class="detail-actions"><button class="button button-light" id="calendarButton" type="button">Add to
+            calendar <span>↗</span></button><a class="text-link" id="directionsLink" href="#location">Get directions
+            <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="location section" id="location">
+      <div class="location-copy">
+        <p class="eyebrow">Find your way</p>
+        <h2>A place made<br />for <em>magic</em></h2>
+        <p>We would be honored to have you with us at <span data-config="venue">[Venue Name]</span>, where our next
+          chapter begins.</p>
+        <address data-config="address">[Full Address]</address><a class="button button-burgundy" id="mapButton"
+          href="https://maps.google.com" target="_blank" rel="noopener">Open in maps <span>↗</span></a>
+      </div>
+      <div class="map-card" id="mapPreview" aria-label="Venue map preview">
+        <div class="map-lines"><i></i><i></i><i></i><i></i></div><span class="map-pin">♥</span><iframe id="mapEmbed"
+          title="Venue location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" hidden></iframe><a
+          class="map-label" id="mapPreviewLink" href="https://maps.google.com" target="_blank" rel="noopener"><b
+            data-config="venue">[Venue Name]</b><small>Tap for directions</small></a>
+      </div>
+    </section>
+
+    <section class="guestbook section" id="guestbook">
+      <div class="guestbook-hero" aria-hidden="true">
+        <img src="./src/image4.png" alt="" loading="lazy" />
+      </div>
+      <div class="section-intro centered">
+        <p class="eyebrow">Leave a little love</p>
+        <h2>Our <em>guestbook</em></h2>
+        <p>Your kind wishes will become part of our story.</p>
+      </div>
+      <div class="guestbook-layout">
+        <form class="wish-form card" id="wishForm">
+          <label>Your name<input id="wishName" required maxlength="50" placeholder="Your name" /></label>
+          <label>Your message<textarea id="wishMessage" required maxlength="300"
+              placeholder="Write a note from the heart…"></textarea></label>
+          <div class="drawing-tools">
+            <div><span class="label">Add a little doodle <small>(optional)</small></span>
+              <div class="colors" role="group" aria-label="Pen color"><button class="color active" style="--pen:#6e2631"
+                  data-color="#6e2631" type="button" aria-label="Burgundy"></button><button class="color"
+                  style="--pen:#b98769" data-color="#b98769" type="button" aria-label="Blush"></button><button
+                  class="color" style="--pen:#526656" data-color="#526656" type="button"
+                  aria-label="Sage"></button><button class="color" style="--pen:#a88136" data-color="#a88136"
+                  type="button" aria-label="Gold"></button></div>
+            </div><button class="clear-drawing" id="clearDrawing" type="button">Clear</button>
+          </div>
+          <canvas id="drawingCanvas" width="660" height="250"
+            aria-label="Optional drawing canvas. Draw with your mouse or finger."></canvas>
+          <button class="button button-burgundy full" type="submit">Send your wishes <span>♡</span></button>
+          <p class="form-status" id="wishStatus" role="status"></p>
+        </form>
+        <div class="wishes wishes-empty" id="wishes" aria-live="polite">
+          <p>Warm wishes from your loved ones will live here.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp section" id="rsvp">
+      <div class="rsvp-photo" aria-hidden="true">
+        <div class="rsvp-photo-glow"></div>
+      </div>
+      <div class="rsvp-panel" id="rsvpPanel">
+        <div class="rsvp-heading">
+          <p class="eyebrow">Will you join us?</p>
+          <h2>Kindly <em>RSVP</em></h2>
+          <p>Please respond by <span data-config="rsvpBy">[RSVP Date]</span></p>
+        </div>
+        <form class="rsvp-form" id="rsvpForm" novalidate>
+          <div class="step-indicator"><span class="active"></span><span></span><span></span></div>
+          <fieldset class="rsvp-step active" data-step="1">
+            <legend>First, may we have your name?</legend><label>Full name<input id="guestName" name="guestName"
+                required autocomplete="name" placeholder="Your full name" /></label><label>Guests attending<select
+                id="guestCount" name="guestCount"></select></label><button class="button button-burgundy next-step"
+              type="button">Continue <span>→</span></button>
+          </fieldset>
+          <fieldset class="rsvp-step" data-step="2">
+            <legend>Will you be there?</legend>
+            <div class="attendance-options"><label><input type="radio" name="attendance" value="Joyfully accepts"
+                  required /><span><b>Joyfully accept</b><small>We wouldn’t miss it</small></span></label><label><input
+                  type="radio" name="attendance" value="Regretfully declines" /><span><b>Regretfully
+                    decline</b><small>Sending love from afar</small></span></label></div>
+            <div class="step-actions"><button class="text-link back-step" type="button">← Back</button><button
+                class="button button-burgundy next-step" type="button">Continue <span>→</span></button></div>
+          </fieldset>
+          <fieldset class="rsvp-step" data-step="3">
+            <legend>Just a few final details</legend><label>Email or phone <small>(optional)</small><input id="contact"
+                name="contact" autocomplete="email" placeholder="For any updates" /></label><label>A note for the couple
+              <small>(optional)</small><textarea id="rsvpNote" name="rsvpNote" maxlength="250"
+                placeholder="A few kind words…"></textarea></label>
+            <div class="step-actions"><button class="text-link back-step" type="button">← Back</button><button
+                class="button button-burgundy" type="submit">Send RSVP <span>♡</span></button></div>
+          </fieldset>
+          <p class="form-status" id="rsvpStatus" role="status"></p>
+        </form>
+      </div>
+      <div class="pass-screen" id="passScreen" hidden>
+        <div class="pass-inner">
+          <div class="pass-top"><span data-config="monogram">J &amp; M</span><small>WEDDING PASS</small></div>
+          <p class="pass-eyebrow">We’re so glad you’ll be there</p>
+          <h2>Thank you,<br /><em id="passName">friend</em>.</h2>
+          <p class="pass-message">We cannot wait to celebrate with you.</p>
+          <div class="pass-details"><span><small>GUESTS</small><b
+                id="passGuests">1</b></span><span><small>DATE</small><b data-config="dateShort">[Wedding
+                Date]</b></span><span><small>STATUS</small><b id="passStatus">Accepted</b></span></div>
+          <p class="pass-venue" data-config="venue">[Venue Name]</p><button class="text-link" id="rsvpAgain"
+            type="button" style="margin-top: 0;">Edit RSVP</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-flower" aria-hidden="true">✦</div>
+      <p data-config="closingMessage">Your presence will make our celebration even more special.</p><a href="#home"
+        class="closing-monogram" data-config="monogram">J <i>&amp;</i> M</a>
+    </section>
+    <footer><span data-config="couple">[Bride Name] &amp; [Groom Name]</span><i>♥</i><span
+        data-config="dateShort">[Wedding Date]</span></footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
